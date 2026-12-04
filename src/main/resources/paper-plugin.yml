@@ -1,0 +1,8 @@
+name: ItemCAT
+version: '${version}'
+
+main: com.BeadiestStar64.itemCAT.ItemCAT
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ BeadiestStar64 ]
